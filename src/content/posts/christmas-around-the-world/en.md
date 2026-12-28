@@ -1,0 +1,89 @@
+---
+title: "A horse skull, a pooping log and 39°C: how the world spends Christmas"
+description: "What people on Reddit say they really do at Christmas, from Wales to Kazakhstan, with their own photos."
+date: 2026-12-28
+tags: [christmas, culture, reddit]
+draft: false
+---
+
+In Wales, a horse’s skull on a pole may come to your door, and you are supposed to out-sing it. In Catalonia, children beat a log until it “poops” presents. In Israel, one person summed up their Christmas tradition in three words: “Going to work.”
+
+All of this comes from Reddit, where people spent December asking each other the same question: what do you actually do at Christmas? This post draws on more than a dozen of those threads. They are personal stories, not statistics, and one family’s habit isn’t a whole country’s. That is also why they’re more fun than an encyclopedia.
+
+<details class="reddit"><summary>Show photo from Reddit: reindeer under the northern lights on Christmas Eve</summary><iframe src="https://embed.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/?embed=true&amp;showmedia=true" title="Reddit post: reindeer under the northern lights on Christmas Eve" height="620" loading="lazy"></iframe></details>
+
+The person who took this one [owns the reindeer](https://www.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/). Where they come from, they say, almost everyone does.
+
+## Uninvited guests
+
+**Wales.** The Mari Lwyd is a horse’s skull on a pole, dressed in a white sheet and ribbons. It goes from house to house between Christmas and New Year, and [you have to beat it in a battle of songs](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tzanmqro8le/), or it gets to raid your kitchen. The commenter admits the raiding part is a joke. Letting it in is good luck.
+
+<details class="reddit"><summary>Show photo from Reddit: the Mari Lwyd</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tzanmqro8le/?embed=true&amp;showmedia=true" title="Reddit post: the Mari Lwyd" height="760" loading="lazy"></iframe></details>
+
+**Newfoundland, Canada.** Mummers [cover their heads and go door to door](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyvr59i4138/) for food and drink. The host has to work out who is under the bedsheet.
+
+<details class="reddit"><summary>Show photo from Reddit: mummers in Newfoundland</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyvr59i4138/?embed=true&amp;showmedia=true" title="Reddit post: mummers in Newfoundland" height="660" loading="lazy"></iframe></details>
+
+**Catalonia.** The Tió de Nadal is a log with a painted face, a red hat and a blanket. Children [feed it through December](https://www.reddit.com/r/AskTheWorld/comments/1yoy8tu/comment/19uhrv3csm9xd/), mostly mandarins. Then they hit it with sticks and sing until the presents come out. The person explaining this signed off with “Very normal stuff!”
+
+## Rituals with strict rules
+
+**Denmark.** The tree stands in the middle of the living room, and the family [joins hands and circles it, singing](https://www.reddit.com/r/AskEurope/comments/1yrb7jm/comment/19ujzcdwp0aat/), before anyone opens a present. Some people move the furniture to make room. Some still use real candles.
+
+**Sweden.** At 3 pm on Christmas Eve, [everyone watches Donald Duck](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyrdolfisn4/). There may also be [one whole almond hidden in the rice porridge](https://www.reddit.com/r/AskEurope/comments/1ysvwxl/comment/19ungmr5of55s/). Whoever finds it has to make up a rhyme or, in other families, will supposedly marry next year.
+
+**Iceland** has the almond too, with a twist: the finder [has to keep a straight face](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tz43b2ov6v8/) until all the pudding is gone.
+
+**Poland.** Christmas Eve supper is meatless and [starts when the first star appears](https://www.reddit.com/r/todayilearned/comments/1ysvad4/). One family in Vancouver has to cheat, because [the sky there is always cloudy](https://www.reddit.com/r/todayilearned/comments/1ysvad4/comment/19umhbfle7b1f/). Someone else pointed out a modern problem: your first star [might be a Starlink satellite](https://www.reddit.com/r/todayilearned/comments/1ysvad4/comment/19umhu483n0kk/).
+
+**Czechia.** The traditional main course is carp, and some families still [keep it alive in the bathtub](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyw8722wd51/) for a few days first. Several people were quick to add that this is fading.
+
+**Finland.** At noon on Christmas Eve, an official in Turku [reads out the Declaration of Christmas Peace](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19u1rxcrnh7r4/) from a balcony, a custom that goes back to the Middle Ages.
+
+**Greece.** Before Christmas trees took over, people [decorated boats](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8enlrz0ym8/). Some still do. Presents come from Saint Basil, on January 1.
+
+## Christmas in a heatwave
+
+**Australia.** Lunch is [prawns, oysters and a barbecue](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8cl6j6ixxf/), and it can be over 35°C. Dessert is pavlova. In a thread called [“Show us ya Pav!”](https://www.reddit.com/r/australia/comments/1ysh6sf/), a neat one topped with fruit lost five points for having no passionfruit, and a cook in Queensland blamed [eleven years of failed pavs](https://www.reddit.com/r/australia/comments/1ysh6sf/comment/19ull2r802q1s/) on the heat.
+
+**New Zealand and Australia** also share backyard cricket: [kids against tipsy aunts and uncles](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8dl002alol/), with rules that change as soon as the kids start winning.
+
+**Brazil.** In Florianópolis, it was almost 39°C when a shopping centre’s [sprinklers went off](https://www.reddit.com/r/brasil/comments/1ys698a/) and rained on the Christmas display. One commenter asked a fair question: in this heat, [why do we keep decorating for winter](https://www.reddit.com/r/brasil/comments/1ys698a/comment/19ulyxkatbebk/)?
+
+## The table matters most
+
+**The Philippines.** Noche Buena is the midnight meal on Christmas Eve. One family posted [photos of their low-budget version over several years](https://www.reddit.com/r/Philippines/comments/1ysa1ca/). It was my favourite post of the lot: no big table, no styling, just what they had cooked.
+
+<details class="reddit"><summary>Show photo from Reddit: a frugal Noche Buena, year after year</summary><iframe src="https://embed.reddit.com/r/Philippines/comments/1ysa1ca/?embed=true&amp;showmedia=true" title="Reddit post: a frugal Noche Buena, year after year" height="640" loading="lazy"></iframe></details>
+
+**Across Africa,** the answers [in one small thread](https://www.reddit.com/r/AskAnAfrican/comments/1ysub0p/) were short and clear. Kenya: church, a trip, or home to the grandparents. South Africa and Eswatini: family, with a braai, which is a barbecue. Ethiopia: Orthodox Christmas is on January 7, when more than 40 days of fasting end with meat, eggs and milk. And Nigeria, in full: “Kill an animal. Cook and eat. Dance, laugh.”
+
+**Kerala, India.** Houses are hung with stars, [carol singers arrive around midnight with Santa and chocolates](https://www.reddit.com/r/AskTheWorld/comments/1ysg4c9/comment/19uljbty1a2n8/), and Christmas Day means appam with stew, plum cake and wine.
+
+## Same party, different name
+
+**Kazakhstan and Uzbekistan.** There’s a decorated tree, a family dinner, presents and a “Snow Father” who brings them. It’s just [all for New Year](https://www.reddit.com/r/AskTheWorld/comments/1yoksfa/comment/19ucrf7bfrnmt/). Other commenters trace this back to the Soviet Union, when the customs moved from one holiday to the other.
+
+<details class="reddit"><summary>Show photo from Reddit: a New Year tree in Kazakhstan</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1ysg4c9/comment/19ulh0qmah1pf/?embed=true&amp;showmedia=true" title="Reddit post: a New Year tree in Kazakhstan" height="660" loading="lazy"></iframe></details>
+
+**Japan.** [Cake and chicken](https://www.reddit.com/r/AskAJapanese/comments/1ylm5jk/), and one commenter adds: “KFC. I’m not joking.” It’s a day for couples and children, and not a public holiday.
+
+**China.** Some people [give each other apples](https://www.reddit.com/r/AskTheWorld/comments/1yoksfa/comment/19ucw3oktqrmq/) on Christmas Eve. It’s a pun: the word for apple sounds like the first part of the Chinese name for that night.
+
+## And some people just stay in
+
+Not everyone had a horse skull. On Christmas Eve, nearly 1,600 comments piled up under [a British thread](https://www.reddit.com/r/CasualUK/comments/1ysr770/) about what people were doing that night. One couple went on an accidental pub crawl. Someone made paper snowflakes in front of a film. Someone else spent two hours at the emergency vet because the beagle had eaten Santa’s mince pie.
+
+<details class="reddit"><summary>Show photo from Reddit: a quiet Christmas in Norway</summary><iframe src="https://embed.reddit.com/r/pics/comments/1ytv0z6/?embed=true&amp;showmedia=true" title="Reddit post: a quiet Christmas in Norway" height="470" loading="lazy"></iframe></details>
+
+## What I take from this
+
+The dates don’t match, and neither do the food, the weather or the person bringing the presents. Some of these customs aren’t even attached to Christmas. What they share is a small, slightly silly rule that everyone in the room follows, because they did it last year too.
+
+That may be what a tradition is: something that only looks strange from outside.
+
+It isn’t quite over, either. The Mari Lwyd is still out until New Year, and Ethiopia celebrates on January 7.
+
+**What’s the rule in your house?** Tell me [on X](https://x.com/jackleeforce).
+
+*Photos are embedded from Reddit and belong to the people who posted them. They load only when you open them.*

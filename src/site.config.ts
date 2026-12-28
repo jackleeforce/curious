@@ -26,4 +26,7 @@ export const SITE = {
  */
 export const TAGS: Record<string, { en: string; zh: string; fr: string }> = {
   example: { en: 'Example', zh: '示例', fr: 'Exemple' },
+  christmas: { en: 'Christmas', zh: '圣诞节', fr: 'Noël' },
+  culture: { en: 'Culture', zh: '文化', fr: 'Culture' },
+  reddit: { en: 'Reddit', zh: 'Reddit', fr: 'Reddit' },
 };

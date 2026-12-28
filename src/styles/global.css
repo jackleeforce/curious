@@ -127,6 +127,11 @@ h1 { font-size: clamp(2.1rem, 1.5rem + 3vw, 3.75rem); max-width: 18em; }
 .prose blockquote { padding-left: 1.1rem; border-left: 4px solid var(--ink); }
 .prose blockquote > * + * { margin-top: 0.8em; }
 .prose img { display: block; max-width: 100%; height: auto; }
+/* Reddit 官方嵌入：点开才加载 */
+.reddit { border: 2px solid var(--ink); }
+.reddit summary { min-height: 48px; padding: 0.7rem 1rem; font: 500 1rem/1.4 var(--head); cursor: pointer; }
+.reddit summary:hover { background: var(--sunk); }
+.reddit iframe { display: block; width: 100%; border: 0; border-top: 2px solid var(--ink); background: #fff; color-scheme: light; }
 .prose hr { border: 0; border-top: 2px solid var(--line); }
 .prose code { font-family: var(--mono); font-size: 0.86em; background: var(--sunk); padding: 0.12em 0.3em; }
 .prose pre { padding: 1rem; overflow-x: auto; background: var(--sunk) !important; line-height: 1.6; }
