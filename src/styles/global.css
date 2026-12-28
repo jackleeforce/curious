@@ -153,3 +153,15 @@ h1 { font-size: clamp(2.1rem, 1.5rem + 3vw, 3.75rem); max-width: 18em; }
   .posts .meta { padding-top: 0.45rem; }
   .meta .draft { display: table; margin: 0.4rem 0 0; }
 }
+
+/* 宽屏：页面加宽，字号略放大；文字保持易读的行长，图片可占满整栏 */
+@media (min-width: 75rem) {
+  body { max-width: 86rem; }
+  .posts li, .columns { grid-template-columns: 13rem minmax(0, 1fr); column-gap: 3rem; }
+  .prose { max-width: none; font-size: 1.25rem; }
+  .prose > * { max-width: 46rem; }
+  .prose > p:has(> img:only-child), .prose > p:has(> img:only-child) + p:has(> em:only-child) { max-width: none; }
+  .prose img { max-height: 50rem; width: auto; }
+  .prose h2 { font-size: 1.9rem; }
+  .prose h3 { font-size: 1.5rem; }
+}
