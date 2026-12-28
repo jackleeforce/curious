@@ -8,7 +8,7 @@ draft: false
 
 In Wales, a horse’s skull on a pole may come to your door, and you are supposed to out-sing it. In Catalonia, children beat a log until it “poops” presents. In Israel, one person summed up their Christmas tradition in three words: “Going to work.”
 
-All of this comes from Reddit, where people spent December asking each other the same question: what do you actually do at Christmas? This post draws on more than a dozen of those threads. They are personal stories, not statistics, and one family’s habit isn’t a whole country’s. That is also why they’re more fun than an encyclopedia.
+All of this comes from Reddit, where people spent December asking each other the same question: what do you actually do at Christmas? This post draws on about twenty of those threads. They are personal stories, not statistics, and one family’s habit isn’t a whole country’s. That is also why they’re more fun than an encyclopedia.
 
 On Christmas Eve, one person photographed [their own reindeer under the northern lights](https://www.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/). Where they come from, they say, almost everyone has some.
 
@@ -36,13 +36,17 @@ On Christmas Eve, one person photographed [their own reindeer under the northern
 
 **Denmark.** The tree stands in the middle of the living room, and the family [joins hands and circles it, singing](https://www.reddit.com/r/AskEurope/comments/1yrb7jm/comment/19ujzcdwp0aat/), before anyone opens a present. Some people move the furniture to make room. Some still use real candles.
 
-**Sweden.** At 3 pm on Christmas Eve, [everyone watches Donald Duck](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyrdolfisn4/). There may also be [one whole almond hidden in the rice porridge](https://www.reddit.com/r/AskEurope/comments/1ysvwxl/comment/19ungmr5of55s/). Whoever finds it has to make up a rhyme or, in other families, will supposedly marry next year.
+**Sweden.** At 3 pm on Christmas Eve, [much of the country watches Donald Duck](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyrdolfisn4/). There may also be [one whole almond hidden in the rice porridge](https://www.reddit.com/r/AskEurope/comments/1ysvwxl/comment/19ungmr5of55s/). Whoever finds it has to make up a rhyme or, in other families, will supposedly marry next year.
 
 **Iceland** has the almond too, with a twist: the finder [has to keep a straight face](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tz43b2ov6v8/) until all the pudding is gone.
 
+**Mexico** hides a small figure of the baby Jesus in a ring-shaped cake for January 6. If it’s in your slice, [you owe everyone tamales on February 2](https://www.reddit.com/r/AskMexico/comments/1yf3t6m/comment/19trna6ik9vs1/). Children may get presents from Santa, from the Three Wise Men or, if they’re lucky, from both.
+
 **Poland.** Christmas Eve supper is meatless and [starts when the first star appears](https://www.reddit.com/r/todayilearned/comments/1ysvad4/). One family in Vancouver has to cheat, because [the sky there is always cloudy](https://www.reddit.com/r/todayilearned/comments/1ysvad4/comment/19umhbfle7b1f/). Someone else pointed out a modern problem: your first star [might be a Starlink satellite](https://www.reddit.com/r/todayilearned/comments/1ysvad4/comment/19umhu483n0kk/).
 
-**Czechia.** The traditional main course is carp, and some families still [keep it alive in the bathtub](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyw8722wd51/) for a few days first. Several people were quick to add that this is fading.
+**Britain** and many of its former colonies have crackers. Two people pull, there’s a small bang, and out fall [a paper hat, a terrible joke and a tiny toy](https://www.reddit.com/r/AskTheWorld/comments/1yjy1yd/comment/19u2gz360gdj7/). They turn up in Norway too, where one family [makes Dad wear the pink crown](https://www.reddit.com/r/AskTheWorld/comments/1yjy1yd/comment/19u3290fptapw/) while he reads the joke.
+
+**Czechia.** The traditional main course is carp, and some families still [keep it alive in the bathtub](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyw8722wd51/) for a few days first. Others say the custom is fading.
 
 **Finland.** At noon on Christmas Eve, an official in Turku [reads out the Declaration of Christmas Peace](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19u1rxcrnh7r4/) from a balcony, a custom that goes back to the Middle Ages.
 
@@ -58,21 +62,29 @@ On Christmas Eve, one person photographed [their own reindeer under the northern
 
 **New Zealand and Australia** also share backyard cricket: [kids against tipsy aunts and uncles](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8dl002alol/), with rules that change as soon as the kids start winning.
 
+**Argentina.** It’s summer there as well, so the menu is [asado, cold drinks, nougat and panettone](https://www.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19umddm2219gh/).
+
 **Brazil.** In Florianópolis, it was almost 39°C when a shopping centre’s [sprinklers went off](https://www.reddit.com/r/brasil/comments/1ys698a/) and rained on the Christmas display. One commenter asked a fair question: in this heat, [why do we keep decorating for winter](https://www.reddit.com/r/brasil/comments/1ys698a/comment/19ulyxkatbebk/)?
 
 ## The table matters most
 
-**The Philippines.** Noche Buena is the midnight meal on Christmas Eve. One family posted [photos of their low-budget version over several years](https://www.reddit.com/r/Philippines/comments/1ysa1ca/). It was my favourite post of the lot: no big table, no styling, just what they had cooked.
+**The Philippines.** Noche Buena is the midnight meal on Christmas Eve. One family posted [photos of their low-budget version over several years](https://www.reddit.com/r/Philippines/comments/1ysa1ca/). It was my favourite post of the lot: a few dishes in everyday containers, and nothing staged about it. It may be the end of a long season, too. One Filipino says people [start decorating in September](https://www.reddit.com/r/AskTheWorld/comments/1ysyc2y/comment/19umrz085xtsy/).
 
 ![Another family’s Noche Buena table, December 2025](./noche-buena.jpg)
 
 *Another family’s Noche Buena table, December 2025. Photo: Ralff Nestor Nacor, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_Noche_Buena_in_the_Philippines,_Dec_2025.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized.*
 
+**Switzerland, probably.** The commenter never names the country, but the clues fit. The classic Christmas dinner there is [a hotpot “completely scrubbed of all Asian influences”](https://www.reddit.com/r/AskReddit/comments/1ymkyxi/comment/19ui7dzb1ily9/), which everyone still calls Chinese fondue. Even the person explaining it has “no clue why”.
+
 **Across Africa,** the answers [in one small thread](https://www.reddit.com/r/AskAnAfrican/comments/1ysub0p/) were short and clear. Kenya: church, a trip, or home to the grandparents. South Africa and Eswatini: family, with a braai, which is a barbecue. Ethiopia: Orthodox Christmas is on January 7, when more than 40 days of fasting end with meat, eggs and milk. And Nigeria, in full: “Kill an animal. Cook and eat. Dance, laugh.”
 
 **Kerala, India.** Houses are hung with stars, [carol singers arrive around midnight with Santa and chocolates](https://www.reddit.com/r/AskTheWorld/comments/1ysg4c9/comment/19uljbty1a2n8/), and Christmas Day means appam with stew, plum cake and wine.
 
-## Same party, different name
+## Where you might not expect it
+
+**Iraq.** According to one commenter, [every city has a Christmas market](https://www.reddit.com/r/AskTheWorld/comments/1yt2d44/comment/19unc3bd9dkv4/), and Christians light a “Christmas torch”. Their picture from Baghdad shows Santa leading a parade past palm trees.
+
+<details class="reddit"><summary>Show photo from Reddit: the Christmas market in Baghdad</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1yt2d44/comment/19unc3bd9dkv4/?embed=true&amp;showmedia=true" title="Reddit post: the Christmas market in Baghdad" height="700" loading="lazy"></iframe></details>
 
 **Kazakhstan and Uzbekistan.** There’s a decorated tree, a family dinner, presents and a “Snow Father” who brings them. It’s just [all for New Year](https://www.reddit.com/r/AskTheWorld/comments/1yoksfa/comment/19ucrf7bfrnmt/). Other commenters trace this back to the Soviet Union, when the customs moved from one holiday to the other.
 
@@ -84,9 +96,7 @@ On Christmas Eve, one person photographed [their own reindeer under the northern
 
 ## And some people just stay in
 
-Not everyone had a horse skull. On Christmas Eve, nearly 1,600 comments piled up under [a British thread](https://www.reddit.com/r/CasualUK/comments/1ysr770/) about what people were doing that night. One couple went on an accidental pub crawl. Someone made paper snowflakes in front of a film. Someone else spent two hours at the emergency vet because the beagle had eaten Santa’s mince pie.
-
-<details class="reddit"><summary>Show photo from Reddit: a quiet Christmas in Norway</summary><iframe src="https://embed.reddit.com/r/pics/comments/1ytv0z6/?embed=true&amp;showmedia=true" title="Reddit post: a quiet Christmas in Norway" height="470" loading="lazy"></iframe></details>
+Not everyone had a horse skull. Nearly 1,600 comments piled up under [a British thread](https://www.reddit.com/r/CasualUK/comments/1ysr770/) about Christmas Eve plans. One couple went on an accidental pub crawl. Someone made paper snowflakes in front of a film. Someone else spent two hours at the emergency vet because the beagle had eaten Santa’s mince pie.
 
 ## What I take from this
 
@@ -94,7 +104,7 @@ The dates don’t match, and neither do the food, the weather or the person brin
 
 That may be what a tradition is: something that only looks strange from outside.
 
-It isn’t quite over, either. The Mari Lwyd is still out until New Year, and Ethiopia celebrates on January 7.
+It isn’t quite over, either. The Mari Lwyd is still out until New Year, Mexico cuts its cake on January 6, and Ethiopia celebrates on January 7.
 
 **What’s the rule in your house?** Tell me [on X](https://x.com/jackleeforce).
 

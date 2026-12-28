@@ -8,7 +8,7 @@ draft: false
 
 在威尔士，可能会有一颗插在杆子上的马头骨来敲门，你得唱歌赢过它。在加泰罗尼亚，孩子们拿棍子敲一根木头，直到它“拉”出礼物。至于以色列，有人只用一句话概括自己的圣诞传统：“去上班。”
 
-这些都来自 Reddit。整个 12 月，网友们都在互相问同一个问题：你们圣诞节到底做什么？这篇文章参考了十几个这样的帖子。它们是个人故事，不是统计数据，一家人的习惯也不能代表一个国家。不过正因为这样，读起来比百科全书有意思。
+这些都来自 Reddit。整个 12 月，网友们都在互相问同一个问题：你们圣诞节到底做什么？这篇文章参考了大约 20 个这样的帖子。它们是个人故事，不是统计数据，一家人的习惯也不能代表一个国家。不过正因为这样，读起来比百科全书有意思。
 
 平安夜，有人拍下了[自家的驯鹿站在极光下](https://www.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/)。据说在他们老家，几乎家家都有驯鹿。
 
@@ -36,13 +36,17 @@ draft: false
 
 **丹麦。** 圣诞树立在客厅正中间，拆礼物之前，全家要[手拉手绕着树唱歌](https://www.reddit.com/r/AskEurope/comments/1yrb7jm/comment/19ujzcdwp0aat/)。有人为此专门挪家具，还有人至今在树上点真蜡烛。
 
-**瑞典。** 平安夜下午 3 点，[大家一起看唐老鸭](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyrdolfisn4/)。有的人家还会[在米粥里藏一颗完整的杏仁](https://www.reddit.com/r/AskEurope/comments/1ysvwxl/comment/19ungmr5of55s/)，吃到的人要当场编一句押韵的话，也有的人家说这个人明年会结婚。
+**瑞典。** 平安夜下午 3 点，[全国很多人一起看唐老鸭](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyrdolfisn4/)。有的人家还会[在米粥里藏一颗完整的杏仁](https://www.reddit.com/r/AskEurope/comments/1ysvwxl/comment/19ungmr5of55s/)，吃到的人要当场编一句押韵的话，也有的人家说这个人明年会结婚。
 
 **冰岛**也藏杏仁，但玩法不同：吃到的人[要不动声色](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tz43b2ov6v8/)，一直装到布丁被吃光。
 
+**墨西哥**把一个小小的圣婴像藏进 1 月 6 日吃的环形蛋糕里。谁切到了，[2 月 2 日就得请大家吃玉米粽](https://www.reddit.com/r/AskMexico/comments/1yf3t6m/comment/19trna6ik9vs1/)。孩子的礼物可能来自圣诞老人，也可能来自东方三博士，运气好的两边都有。
+
 **波兰。** 平安夜晚餐不吃肉，[等第一颗星星出现才开饭](https://www.reddit.com/r/todayilearned/comments/1ysvad4/)。温哥华有一家人每年只能通融一下，因为[那里总是阴天](https://www.reddit.com/r/todayilearned/comments/1ysvad4/comment/19umhbfle7b1f/)。还有人提出一个现代难题：你看到的第一颗星，[说不定是星链卫星](https://www.reddit.com/r/todayilearned/comments/1ysvad4/comment/19umhu483n0kk/)。
 
-**捷克。** 传统主菜是鲤鱼，有些人家至今会先把活鱼[在浴缸里养几天](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyw8722wd51/)。不过好几个人都赶紧补充，现在这么做的越来越少了。
+**英国**和不少前殖民地有圣诞拉炮。两个人各拉一头，“啪”的一声，掉出[一顶纸帽子、一个很冷的笑话和一件小玩具](https://www.reddit.com/r/AskTheWorld/comments/1yjy1yd/comment/19u2gz360gdj7/)。挪威也有，有一家人会[逼爸爸戴上粉色纸王冠](https://www.reddit.com/r/AskTheWorld/comments/1yjy1yd/comment/19u3290fptapw/)念笑话。
+
+**捷克。** 传统主菜是鲤鱼，有些人家至今会先把活鱼[在浴缸里养几天](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyw8722wd51/)。不过也有人说，现在这么做的越来越少了。
 
 **芬兰。** 平安夜正午，图尔库的一位官员会在阳台上[宣读《圣诞和平宣言》](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19u1rxcrnh7r4/)，这个习俗可以追溯到中世纪。
 
@@ -58,21 +62,29 @@ draft: false
 
 **新西兰和澳大利亚**还有一个共同节目：后院板球。[孩子们对阵喝多了的叔叔阿姨](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8dl002alol/)，孩子一领先，规则就变。
 
+**阿根廷。** 那里同样是夏天，所以吃的是[阿根廷烤肉、冰镇饮料、牛轧糖和潘妮托尼面包](https://www.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19umddm2219gh/)。
+
 **巴西。** 弗洛里亚诺波利斯的气温接近 39°C，一家商场的[消防喷淋突然启动](https://www.reddit.com/r/brasil/comments/1ys698a/)，给圣诞布景下了一场“雨”。有网友问得很在理：这么热的天，[我们为什么还非要做冬天的装饰](https://www.reddit.com/r/brasil/comments/1ys698a/comment/19ulyxkatbebk/)？
 
 ## 最要紧的是那张饭桌
 
-**菲律宾。** Noche Buena 是平安夜的午夜大餐。有一家人晒出了[他们历年的省钱版](https://www.reddit.com/r/Philippines/comments/1ysa1ca/)。这是我最喜欢的一个帖子：没有大桌子，也没有摆拍，就是自己家做的几样菜。
+**菲律宾。** Noche Buena 是平安夜的午夜大餐。有一家人晒出了[他们历年的省钱版](https://www.reddit.com/r/Philippines/comments/1ysa1ca/)。这是我最喜欢的一个帖子：几样菜装在平常的盒子里，一点也不刻意。而且这可能是一个漫长节日季的尾声：有菲律宾网友说，大家[从 9 月就开始布置](https://www.reddit.com/r/AskTheWorld/comments/1ysyc2y/comment/19umrz085xtsy/)。
 
 ![另一户菲律宾人家的 Noche Buena，2025 年 12 月](./noche-buena.jpg)
 
 *另一户菲律宾人家的 Noche Buena，2025 年 12 月。图：Ralff Nestor Nacor，[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_Noche_Buena_in_the_Philippines,_Dec_2025.jpg)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，已缩小。*
 
+**大概是瑞士。** 留言的人没说是哪个国家，但线索都对得上。当地典型的圣诞大餐，是一种[“把亚洲痕迹清除得干干净净”的火锅](https://www.reddit.com/r/AskReddit/comments/1ymkyxi/comment/19ui7dzb1ily9/)，可大家还是叫它“中国火锅”。连介绍的人自己都说，“完全不知道为什么”。
+
 **非洲。** [一个小帖子](https://www.reddit.com/r/AskAnAfrican/comments/1ysub0p/)里的回答都很干脆。肯尼亚：去教堂、出门玩，或者回爷爷奶奶家。南非和斯威士兰：家人团聚，加上当地的烧烤 braai。埃塞俄比亚：东正教圣诞节在 1 月 7 日，40 多天的斋戒到这天结束，可以吃肉、鸡蛋和奶了。尼日利亚的完整回答是：“宰一头牲口，做熟，吃掉。跳舞，大笑。”
 
 **印度喀拉拉邦。** 家家挂起星星灯，[午夜前后，唱颂歌的队伍带着圣诞老人和巧克力上门](https://www.reddit.com/r/AskTheWorld/comments/1ysg4c9/comment/19uljbty1a2n8/)。圣诞当天要吃米饼配炖菜、李子蛋糕，再喝点葡萄酒。
 
-## 一样的热闹，不一样的名字
+## 你可能想不到的地方
+
+**伊拉克。** 据一位网友说，[每座城市都有圣诞集市](https://www.reddit.com/r/AskTheWorld/comments/1yt2d44/comment/19unc3bd9dkv4/)，基督徒还会点燃“圣诞火炬”。这位网友贴的巴格达集市图里，圣诞老人领着队伍从棕榈树旁走过。
+
+<details class="reddit"><summary>显示 Reddit 图片：巴格达的圣诞集市</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1yt2d44/comment/19unc3bd9dkv4/?embed=true&amp;showmedia=true" title="Reddit 帖子：巴格达的圣诞集市" height="700" loading="lazy"></iframe></details>
 
 **哈萨克斯坦和乌兹别克斯坦。** 有装饰好的树、家庭聚餐、礼物，还有送礼物的“雪爷爷”，只是[全都放在新年](https://www.reddit.com/r/AskTheWorld/comments/1yoksfa/comment/19ucrf7bfrnmt/)。其他网友说，这要追溯到苏联时期，当时这些习俗从圣诞挪到了新年。
 
@@ -84,9 +96,7 @@ draft: false
 
 ## 也有人只是待在家里
 
-不是每个人都有马头骨上门。平安夜，[一个英国帖子](https://www.reddit.com/r/CasualUK/comments/1ysr770/)问大家当晚在做什么，下面有将近 1600 条评论。一对夫妻不小心喝遍了好几家酒吧，有人边看电影边剪纸雪花，还有人在宠物急诊待了两个小时，因为家里的比格犬把留给圣诞老人的馅饼吃了。
-
-<details class="reddit"><summary>显示 Reddit 图片：挪威，安静的圣诞</summary><iframe src="https://embed.reddit.com/r/pics/comments/1ytv0z6/?embed=true&amp;showmedia=true" title="Reddit 帖子：挪威，安静的圣诞" height="470" loading="lazy"></iframe></details>
+不是每个人都有马头骨上门。[一个英国帖子](https://www.reddit.com/r/CasualUK/comments/1ysr770/)问大家平安夜做什么，下面有将近 1600 条评论。一对夫妻不小心喝遍了好几家酒吧，有人边看电影边剪纸雪花，还有人在宠物急诊待了两个小时，因为家里的比格犬把留给圣诞老人的馅饼吃了。
 
 ## 我的感受
 
@@ -94,7 +104,7 @@ draft: false
 
 也许传统就是这样，只有从外面看才显得奇怪。
 
-而且这个节还没完全过完：Mari Lwyd 会一直走到新年，埃塞俄比亚要到 1 月 7 日才过圣诞。
+而且这个节还没完全过完：Mari Lwyd 会一直走到新年，墨西哥 1 月 6 日才切蛋糕，埃塞俄比亚 1 月 7 日才过圣诞。
 
 **你家有什么规矩？** 欢迎[在 X 上告诉我](https://x.com/jackleeforce)。
 
