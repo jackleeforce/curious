@@ -1,0 +1,45 @@
+---
+import LangSwitch from '../components/LangSwitch.astro';
+import Shell from '../components/Shell.astro';
+import { HTML_LANG, LANGS, localPath, UI } from '../i18n';
+import Base from '../layouts/Base.astro';
+import { SITE } from '../site.config';
+
+// GitHub Pages 只认根目录的一个 404.html，所以三种语言都放在这一页里，
+// 按网址前缀（/zh/、/fr/）显示；不读取浏览器语言。没有 JS 时显示英文。
+---
+<Base lang="en" title={UI.en.notFound} description={UI.en.notFoundText} noindex>
+  {LANGS.map((lang) => (
+    <div data-locale={lang} lang={HTML_LANG[lang]} data-title={`${UI[lang].notFound} | ${SITE.name}`} hidden={lang !== 'en'}>
+      <Shell lang={lang}>
+        <h1>{UI[lang].notFound}</h1>
+        <LangSwitch lang={lang} path="/" />
+        <p class="lead">{UI[lang].notFoundText}</p>
+        <p class="back"><a href={localPath(lang, '/')}>{UI[lang].allPosts}</a></p>
+      </Shell>
+    </div>
+  ))}
+  <script is:inline>
+    (() => {
+      const views = [...document.querySelectorAll('[data-locale]')];
+      const show = (lang) => {
+        for (const v of views) {
+          v.hidden = v.dataset.locale !== lang;
+          if (!v.hidden) {
+            document.documentElement.lang = v.lang;
+            document.title = v.dataset.title;
+          }
+        }
+      };
+      const prefix = location.pathname.split('/')[1];
+      if (prefix === 'zh' || prefix === 'fr') show(prefix);
+      document.addEventListener('click', (e) => {
+        const link = e.target.closest('[data-switch]');
+        if (!link || e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        show(link.dataset.switch);
+        document.querySelector('[data-locale]:not([hidden]) [data-switch][aria-current]').focus();
+      });
+    })();
+  </script>
+</Base>

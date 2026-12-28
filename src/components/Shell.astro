@@ -1,0 +1,33 @@
+---
+import { localPath, UI, type Lang } from '../i18n';
+import { SITE } from '../site.config';
+
+interface Props {
+  lang: Lang;
+  /** 当前栏目，用来标记菜单。 */
+  section?: 'posts' | 'tags' | 'about';
+}
+const { lang, section } = Astro.props;
+const t = UI[lang];
+const menu = [
+  { key: 'posts', href: '/' },
+  { key: 'tags', href: '/tags/' },
+  { key: 'about', href: '/about/' },
+] as const;
+---
+<a class="skip" href={`#main-${lang}`}>{t.skip}</a>
+<header class="top">
+  <a class="brand" href={localPath(lang, '/')}>{SITE.name}</a>
+  <nav aria-label={t.menu}>
+    <ul role="list">
+      {menu.map((m) => (
+        <li><a href={localPath(lang, m.href)} aria-current={m.key === section ? 'true' : undefined}>{t[m.key]}</a></li>
+      ))}
+    </ul>
+  </nav>
+</header>
+<main id={`main-${lang}`} tabindex="-1"><slot /></main>
+<footer class="foot">
+  <span>{SITE.author}</span>
+  <a href={localPath(lang, '/rss.xml')}>{t.rss}</a>
+</footer>

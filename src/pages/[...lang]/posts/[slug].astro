@@ -1,0 +1,55 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { render } from 'astro:content';
+import LangSwitch from '../../../components/LangSwitch.astro';
+import Shell from '../../../components/Shell.astro';
+import { formatDate, langPaths, localPath, tagLabel, UI } from '../../../i18n';
+import Base from '../../../layouts/Base.astro';
+import { getPosts } from '../../../lib/posts';
+
+export const getStaticPaths = (async () => {
+  const all = await getPosts();
+  return langPaths().flatMap(({ params, props: { lang } }) =>
+    all
+      .filter((p) => p.entries[lang])
+      .map((post) => ({ params: { ...params, slug: post.slug }, props: { lang, post } })),
+  );
+}) satisfies GetStaticPaths;
+
+const { lang, post } = Astro.props;
+const t = UI[lang];
+const entry = post.entries[lang]!;
+const { title, description } = entry.data;
+const { Content } = await render(entry);
+const path = `/posts/${post.slug}/`;
+---
+<Base
+  lang={lang}
+  title={title}
+  description={description}
+  path={path}
+  langs={post.langs}
+  image={`/og/${lang}/${post.slug}.png`}
+  published={post.date}
+  noindex={post.draft}
+>
+  <Shell lang={lang}>
+    <article>
+      <h1>{title}</h1>
+      <LangSwitch lang={lang} path={path} langs={post.langs} />
+      <div class="columns">
+        <div class="meta">
+          <time datetime={post.date.toISOString().slice(0, 10)}>{formatDate(post.date, lang)}</time>
+          {post.draft && <span class="draft">{t.draft}</span>}
+          {post.tags.length > 0 && (
+            <ul class="tags" role="list" aria-label={t.tags}>
+              {post.tags.map((tag) => <li><a href={localPath(lang, `/tags/${tag}/`)}>{tagLabel(tag, lang)}</a></li>)}
+            </ul>
+          )}
+        </div>
+        <div class="prose"><Content /></div>
+      </div>
+    </article>
+    <p class="back"><a href={localPath(lang, '/')}>{t.allPosts}</a></p>
+  </Shell>
+</Base>

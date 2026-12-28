@@ -1,0 +1,38 @@
+---
+import type { GetStaticPaths } from 'astro';
+import LangSwitch from '../../../components/LangSwitch.astro';
+import PostList from '../../../components/PostList.astro';
+import Shell from '../../../components/Shell.astro';
+import { langPaths, LANGS, localPath, tagLabel, UI } from '../../../i18n';
+import Base from '../../../layouts/Base.astro';
+import { getPosts, tagsOf } from '../../../lib/posts';
+
+export const getStaticPaths = (async () => {
+  const all = await getPosts();
+  return langPaths().flatMap(({ params, props: { lang } }) => {
+    const posts = all.filter((p) => p.entries[lang]);
+    return tagsOf(posts).map((tag) => ({
+      params: { ...params, tag },
+      props: {
+        lang,
+        tag,
+        posts: posts.filter((p) => p.tags.includes(tag)),
+        langs: LANGS.filter((l) => all.some((p) => p.entries[l] && p.tags.includes(tag))),
+      },
+    }));
+  });
+}) satisfies GetStaticPaths;
+
+const { lang, tag, posts, langs } = Astro.props;
+const t = UI[lang];
+const title = t.tagTitle(tagLabel(tag, lang));
+const path = `/tags/${tag}/`;
+---
+<Base lang={lang} title={title} description={title} path={path} langs={langs}>
+  <Shell lang={lang} section="tags">
+    <h1>{title}</h1>
+    <LangSwitch lang={lang} path={path} langs={langs} />
+    <PostList lang={lang} posts={posts} />
+    <p class="back"><a href={localPath(lang, '/tags/')}>{t.allTags}</a></p>
+  </Shell>
+</Base>

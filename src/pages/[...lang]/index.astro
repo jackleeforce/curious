@@ -1,0 +1,26 @@
+---
+import LangSwitch from '../../components/LangSwitch.astro';
+import PostList from '../../components/PostList.astro';
+import QuestionMark from '../../components/QuestionMark.astro';
+import Shell from '../../components/Shell.astro';
+import { langPaths, UI } from '../../i18n';
+import Base from '../../layouts/Base.astro';
+import { getPosts } from '../../lib/posts';
+import { SITE } from '../../site.config';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props;
+const t = UI[lang];
+const posts = await getPosts(lang);
+---
+<Base lang={lang} title={SITE.name} description={SITE.description[lang]} path="/">
+  <Shell lang={lang} section="posts">
+    <h1 class="ask">
+      <span class="sr">{t.questionText}</span>
+      <span class="ask-visual" aria-hidden="true">{t.question}<QuestionMark /></span>
+    </h1>
+    <p class="intro">{SITE.description[lang]}</p>
+    <LangSwitch lang={lang} path="/" />
+    {posts.length ? <PostList lang={lang} posts={posts} /> : <p class="empty">{t.empty}</p>}
+  </Shell>
+</Base>

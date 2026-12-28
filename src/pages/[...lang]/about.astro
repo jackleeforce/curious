@@ -1,0 +1,20 @@
+---
+import LangSwitch from '../../components/LangSwitch.astro';
+import Shell from '../../components/Shell.astro';
+import { langPaths, UI } from '../../i18n';
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../site.config';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props;
+---
+<Base lang={lang} title={UI[lang].about} description={SITE.description[lang]} path="/about/">
+  <Shell lang={lang} section="about">
+    <h1>{UI[lang].about}</h1>
+    <LangSwitch lang={lang} path="/about/" />
+    <p class="lead">{SITE.description[lang]}</p>
+    <ul class="links" role="list">
+      {SITE.links.map((l) => <li><a href={l.url} rel="me">{l.label}</a></li>)}
+    </ul>
+  </Shell>
+</Base>

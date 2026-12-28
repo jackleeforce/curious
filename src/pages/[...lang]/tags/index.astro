@@ -1,0 +1,30 @@
+---
+import LangSwitch from '../../../components/LangSwitch.astro';
+import Shell from '../../../components/Shell.astro';
+import { langPaths, localPath, tagLabel, UI } from '../../../i18n';
+import Base from '../../../layouts/Base.astro';
+import { getPosts, tagsOf } from '../../../lib/posts';
+import { SITE } from '../../../site.config';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props;
+const t = UI[lang];
+const posts = await getPosts(lang);
+const tags = tagsOf(posts);
+---
+<Base lang={lang} title={t.tags} description={SITE.description[lang]} path="/tags/">
+  <Shell lang={lang} section="tags">
+    <h1>{t.tags}</h1>
+    <LangSwitch lang={lang} path="/tags/" />
+    {tags.length ? (
+      <ul class="tag-index" role="list">
+        {tags.map((tag) => (
+          <li>
+            <a href={localPath(lang, `/tags/${tag}/`)}>{tagLabel(tag, lang)}</a>
+            <span>{posts.filter((p) => p.tags.includes(tag)).length}</span>
+          </li>
+        ))}
+      </ul>
+    ) : <p class="empty">{t.noTags}</p>}
+  </Shell>
+</Base>

@@ -1,0 +1,31 @@
+---
+import { HTML_LANG, LANGS, localPath, SWITCH, UI, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  /** 不带语言前缀的路径，例如 /posts/hello/ */
+  path: string;
+  /** 实际存在的语言版本；只有未写完的草稿会缺。 */
+  langs?: readonly Lang[];
+}
+const { lang, path, langs = LANGS } = Astro.props;
+---
+<nav class="switch" aria-label={UI[lang].language}>
+  <ul role="list">
+    {SWITCH.map((s) => (
+      <li>
+        {langs.includes(s.lang) ? (
+          <a
+            href={localPath(s.lang, path)}
+            lang={HTML_LANG[s.lang]}
+            hreflang={HTML_LANG[s.lang]}
+            data-switch={s.lang}
+            aria-current={s.lang === lang ? 'page' : undefined}
+          >{s.label}</a>
+        ) : (
+          <span lang={HTML_LANG[s.lang]} title={UI[lang].unavailable}>{s.label}</span>
+        )}
+      </li>
+    ))}
+  </ul>
+</nav>

@@ -1,0 +1,27 @@
+---
+import { formatDate, localPath, UI, type Lang } from '../i18n';
+import type { Post } from '../lib/posts';
+
+interface Props {
+  lang: Lang;
+  posts: Post[];
+}
+const { lang, posts } = Astro.props;
+---
+<ol class="posts" role="list">
+  {posts.map((p) => {
+    const { title, description } = p.entries[lang]!.data;
+    return (
+      <li>
+        <div class="meta">
+          <time datetime={p.date.toISOString().slice(0, 10)}>{formatDate(p.date, lang)}</time>
+          {p.draft && <span class="draft">{UI[lang].draft}</span>}
+        </div>
+        <div>
+          <h2><a href={localPath(lang, `/posts/${p.slug}/`)}>{title}</a></h2>
+          <p>{description}</p>
+        </div>
+      </li>
+    );
+  })}
+</ol>
