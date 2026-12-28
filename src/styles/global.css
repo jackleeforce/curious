@@ -140,6 +140,9 @@ h1 { font-size: clamp(2.1rem, 1.5rem + 3vw, 3.75rem); max-width: 18em; }
 .prose :is(th, td) { padding: 0.45rem 1.1rem 0.45rem 0; text-align: left; border-bottom: 1px solid var(--line); }
 /* 中文没有真正的斜体，改用着重号 */
 :lang(zh) .prose em { font-style: normal; text-emphasis: filled dot; text-emphasis-position: under right; }
+/* 图注：图片下一段的整段斜体；文末说明同样处理 */
+.prose p:has(> img:only-child) + p:has(> em:only-child) { margin-top: 0.5em; }
+.prose :is(p:has(> img:only-child) + p, p:last-child) > em:only-child { color: var(--muted); font-size: 0.9rem; font-style: normal; text-emphasis: none; }
 @media (prefers-color-scheme: dark) {
   .astro-code, .astro-code span { color: var(--shiki-dark) !important; }
 }

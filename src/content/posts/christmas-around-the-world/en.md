@@ -1,6 +1,6 @@
 ---
 title: "A horse skull, a pooping log and 39°C: how the world spends Christmas"
-description: "What people on Reddit say they really do at Christmas, from Wales to Kazakhstan, with their own photos."
+description: "What people on Reddit say they really do at Christmas, from Wales to Kazakhstan, with links to their stories."
 date: 2026-12-28
 tags: [christmas, culture, reddit]
 draft: false
@@ -10,21 +10,27 @@ In Wales, a horse’s skull on a pole may come to your door, and you are suppose
 
 All of this comes from Reddit, where people spent December asking each other the same question: what do you actually do at Christmas? This post draws on more than a dozen of those threads. They are personal stories, not statistics, and one family’s habit isn’t a whole country’s. That is also why they’re more fun than an encyclopedia.
 
-<details class="reddit"><summary>Show photo from Reddit: reindeer under the northern lights on Christmas Eve</summary><iframe src="https://embed.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/?embed=true&amp;showmedia=true" title="Reddit post: reindeer under the northern lights on Christmas Eve" height="620" loading="lazy"></iframe></details>
+On Christmas Eve, one person photographed [their own reindeer under the northern lights](https://www.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/). Where they come from, they say, almost everyone has some.
 
-The person who took this one [owns the reindeer](https://www.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/). Where they come from, they say, almost everyone does.
+<details class="reddit"><summary>Show photo from Reddit: reindeer under the northern lights on Christmas Eve</summary><iframe src="https://embed.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/?embed=true&amp;showmedia=true" title="Reddit post: reindeer under the northern lights on Christmas Eve" height="620" loading="lazy"></iframe></details>
 
 ## Uninvited guests
 
 **Wales.** The Mari Lwyd is a horse’s skull on a pole, dressed in a white sheet and ribbons. It goes from house to house between Christmas and New Year, and [you have to beat it in a battle of songs](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tzanmqro8le/), or it gets to raid your kitchen. The commenter admits the raiding part is a joke. Letting it in is good luck.
 
-<details class="reddit"><summary>Show photo from Reddit: the Mari Lwyd</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tzanmqro8le/?embed=true&amp;showmedia=true" title="Reddit post: the Mari Lwyd" height="760" loading="lazy"></iframe></details>
+![A Mari Lwyd with ribbons and a white sheet](./mari-lwyd.jpg)
+
+*A Mari Lwyd with ribbons and a white sheet. Photo: R. fiend, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mari_Lwyd_%28wiki%29.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), resized.*
 
 **Newfoundland, Canada.** Mummers [cover their heads and go door to door](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyvr59i4138/) for food and drink. The host has to work out who is under the bedsheet.
 
 <details class="reddit"><summary>Show photo from Reddit: mummers in Newfoundland</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyvr59i4138/?embed=true&amp;showmedia=true" title="Reddit post: mummers in Newfoundland" height="660" loading="lazy"></iframe></details>
 
 **Catalonia.** The Tió de Nadal is a log with a painted face, a red hat and a blanket. Children [feed it through December](https://www.reddit.com/r/AskTheWorld/comments/1yoy8tu/comment/19uhrv3csm9xd/), mostly mandarins. Then they hit it with sticks and sing until the presents come out. The person explaining this signed off with “Very normal stuff!”
+
+![A Tió de Nadal in El Pinell de Brai, Catalonia](./tio-de-nadal.jpg)
+
+*A Tió de Nadal in El Pinell de Brai, Catalonia. Photo: Juan Emilio Prades Bel, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:El_Ti%C3%B3_de_Nadal_2024,_El_Pinell_de_Brai.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), resized.*
 
 ## Rituals with strict rules
 
@@ -46,6 +52,10 @@ The person who took this one [owns the reindeer](https://www.reddit.com/r/Nature
 
 **Australia.** Lunch is [prawns, oysters and a barbecue](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8cl6j6ixxf/), and it can be over 35°C. Dessert is pavlova. In a thread called [“Show us ya Pav!”](https://www.reddit.com/r/australia/comments/1ysh6sf/), a neat one topped with fruit lost five points for having no passionfruit, and a cook in Queensland blamed [eleven years of failed pavs](https://www.reddit.com/r/australia/comments/1ysh6sf/comment/19ull2r802q1s/) on the heat.
 
+![A Christmas pavlova with pomegranate seeds](./pavlova.jpg)
+
+*A Christmas pavlova with pomegranate seeds. Photo: Blueberry pancake, Shades0404, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_pavlova.jpg), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/), resized.*
+
 **New Zealand and Australia** also share backyard cricket: [kids against tipsy aunts and uncles](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8dl002alol/), with rules that change as soon as the kids start winning.
 
 **Brazil.** In Florianópolis, it was almost 39°C when a shopping centre’s [sprinklers went off](https://www.reddit.com/r/brasil/comments/1ys698a/) and rained on the Christmas display. One commenter asked a fair question: in this heat, [why do we keep decorating for winter](https://www.reddit.com/r/brasil/comments/1ys698a/comment/19ulyxkatbebk/)?
@@ -54,7 +64,9 @@ The person who took this one [owns the reindeer](https://www.reddit.com/r/Nature
 
 **The Philippines.** Noche Buena is the midnight meal on Christmas Eve. One family posted [photos of their low-budget version over several years](https://www.reddit.com/r/Philippines/comments/1ysa1ca/). It was my favourite post of the lot: no big table, no styling, just what they had cooked.
 
-<details class="reddit"><summary>Show photo from Reddit: a frugal Noche Buena, year after year</summary><iframe src="https://embed.reddit.com/r/Philippines/comments/1ysa1ca/?embed=true&amp;showmedia=true" title="Reddit post: a frugal Noche Buena, year after year" height="640" loading="lazy"></iframe></details>
+![Another family’s Noche Buena table, December 2025](./noche-buena.jpg)
+
+*Another family’s Noche Buena table, December 2025. Photo: Ralff Nestor Nacor, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_Noche_Buena_in_the_Philippines,_Dec_2025.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized.*
 
 **Across Africa,** the answers [in one small thread](https://www.reddit.com/r/AskAnAfrican/comments/1ysub0p/) were short and clear. Kenya: church, a trip, or home to the grandparents. South Africa and Eswatini: family, with a braai, which is a barbecue. Ethiopia: Orthodox Christmas is on January 7, when more than 40 days of fasting end with meat, eggs and milk. And Nigeria, in full: “Kill an animal. Cook and eat. Dance, laugh.”
 
@@ -86,4 +98,4 @@ It isn’t quite over, either. The Mari Lwyd is still out until New Year, and Et
 
 **What’s the rule in your house?** Tell me [on X](https://x.com/jackleeforce).
 
-*Photos are embedded from Reddit and belong to the people who posted them. They load only when you open them.*
+*Photos shown directly come from Wikimedia Commons under the licences listed, and were not taken by the Reddit users quoted here. The others are embedded from Reddit, belong to the people who posted them, and load only when you open them.*

@@ -1,6 +1,6 @@
 ---
 title: "马头骨、会“拉”礼物的木头和 39°C：世界各地的人怎么过圣诞"
-description: "从威尔士到哈萨克斯坦，Reddit 网友讲自己到底怎么过圣诞，附他们贴的图。"
+description: "从威尔士到哈萨克斯坦，Reddit 网友讲自己到底怎么过圣诞，附原帖链接。"
 date: 2026-12-28
 tags: [christmas, culture, reddit]
 draft: false
@@ -10,21 +10,27 @@ draft: false
 
 这些都来自 Reddit。整个 12 月，网友们都在互相问同一个问题：你们圣诞节到底做什么？这篇文章参考了十几个这样的帖子。它们是个人故事，不是统计数据，一家人的习惯也不能代表一个国家。不过正因为这样，读起来比百科全书有意思。
 
-<details class="reddit"><summary>显示 Reddit 图片：平安夜，极光下的驯鹿</summary><iframe src="https://embed.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/?embed=true&amp;showmedia=true" title="Reddit 帖子：平安夜，极光下的驯鹿" height="620" loading="lazy"></iframe></details>
+平安夜，有人拍下了[自家的驯鹿站在极光下](https://www.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/)。据说在他们老家，几乎家家都有驯鹿。
 
-拍照的人[就是这群驯鹿的主人](https://www.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/)。据说在他们老家，几乎家家都有驯鹿。
+<details class="reddit"><summary>显示 Reddit 图片：平安夜，极光下的驯鹿</summary><iframe src="https://embed.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/?embed=true&amp;showmedia=true" title="Reddit 帖子：平安夜，极光下的驯鹿" height="620" loading="lazy"></iframe></details>
 
 ## 不请自来的客人
 
 **威尔士。** Mari Lwyd 是一颗插在杆子上的马头骨，披着白布，系着彩带。从圣诞到新年，它挨家挨户上门，[你得跟它对歌，还得赢](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tzanmqro8le/)，不然它就要洗劫你的厨房。留言的人承认，洗劫是开玩笑的，其实请它进门会带来好运。
 
-<details class="reddit"><summary>显示 Reddit 图片：威尔士的 Mari Lwyd</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tzanmqro8le/?embed=true&amp;showmedia=true" title="Reddit 帖子：威尔士的 Mari Lwyd" height="760" loading="lazy"></iframe></details>
+![披白布、系彩带的 Mari Lwyd](./mari-lwyd.jpg)
+
+*披白布、系彩带的 Mari Lwyd。图：R. fiend，[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mari_Lwyd_%28wiki%29.jpg)，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，已缩小。*
 
 **加拿大纽芬兰。** 人们[蒙着头，挨家挨户讨吃讨喝](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyvr59i4138/)，主人要猜出床单底下是谁。
 
 <details class="reddit"><summary>显示 Reddit 图片：纽芬兰的蒙面串门</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyvr59i4138/?embed=true&amp;showmedia=true" title="Reddit 帖子：纽芬兰的蒙面串门" height="660" loading="lazy"></iframe></details>
 
 **加泰罗尼亚。** Tió de Nadal 是一根画了笑脸、戴着红帽子、盖着毯子的木头。孩子们[整个 12 月都在“喂”它](https://www.reddit.com/r/AskTheWorld/comments/1yoy8tu/comment/19uhrv3csm9xd/)，主要喂橘子，然后一边唱歌一边拿棍子敲，直到礼物掉出来。介绍这个习俗的人最后补了一句：“很正常的事！”
+
+![加泰罗尼亚小镇 El Pinell de Brai 的 Tió de Nadal](./tio-de-nadal.jpg)
+
+*加泰罗尼亚小镇 El Pinell de Brai 的 Tió de Nadal。图：Juan Emilio Prades Bel，[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:El_Ti%C3%B3_de_Nadal_2024,_El_Pinell_de_Brai.jpg)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，已缩小。*
 
 ## 规矩很严的仪式
 
@@ -46,6 +52,10 @@ draft: false
 
 **澳大利亚。** 午餐是[大虾、生蚝和烧烤](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8cl6j6ixxf/)，气温可能超过 35°C。甜点是奶油蛋白蛋糕 pavlova。在一个叫[“晒晒你的 Pav！”](https://www.reddit.com/r/australia/comments/1ysh6sf/)的帖子里，一个摆满水果、十分工整的蛋糕因为没放百香果被扣了 5 分。昆士兰一位网友则说，天太热，自己[连续 11 年都没做成功](https://www.reddit.com/r/australia/comments/1ysh6sf/comment/19ull2r802q1s/)。
 
+![撒满石榴籽的圣诞 pavlova](./pavlova.jpg)
+
+*撒满石榴籽的圣诞 pavlova。图：Blueberry pancake, Shades0404，[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_pavlova.jpg)，[CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)，已缩小。*
+
 **新西兰和澳大利亚**还有一个共同节目：后院板球。[孩子们对阵喝多了的叔叔阿姨](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8dl002alol/)，孩子一领先，规则就变。
 
 **巴西。** 弗洛里亚诺波利斯的气温接近 39°C，一家商场的[消防喷淋突然启动](https://www.reddit.com/r/brasil/comments/1ys698a/)，给圣诞布景下了一场“雨”。有网友问得很在理：这么热的天，[我们为什么还非要做冬天的装饰](https://www.reddit.com/r/brasil/comments/1ys698a/comment/19ulyxkatbebk/)？
@@ -54,7 +64,9 @@ draft: false
 
 **菲律宾。** Noche Buena 是平安夜的午夜大餐。有一家人晒出了[他们历年的省钱版](https://www.reddit.com/r/Philippines/comments/1ysa1ca/)。这是我最喜欢的一个帖子：没有大桌子，也没有摆拍，就是自己家做的几样菜。
 
-<details class="reddit"><summary>显示 Reddit 图片：一家人历年的省钱版平安夜大餐</summary><iframe src="https://embed.reddit.com/r/Philippines/comments/1ysa1ca/?embed=true&amp;showmedia=true" title="Reddit 帖子：一家人历年的省钱版平安夜大餐" height="640" loading="lazy"></iframe></details>
+![另一户菲律宾人家的 Noche Buena，2025 年 12 月](./noche-buena.jpg)
+
+*另一户菲律宾人家的 Noche Buena，2025 年 12 月。图：Ralff Nestor Nacor，[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_Noche_Buena_in_the_Philippines,_Dec_2025.jpg)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，已缩小。*
 
 **非洲。** [一个小帖子](https://www.reddit.com/r/AskAnAfrican/comments/1ysub0p/)里的回答都很干脆。肯尼亚：去教堂、出门玩，或者回爷爷奶奶家。南非和斯威士兰：家人团聚，加上当地的烧烤 braai。埃塞俄比亚：东正教圣诞节在 1 月 7 日，40 多天的斋戒到这天结束，可以吃肉、鸡蛋和奶了。尼日利亚的完整回答是：“宰一头牲口，做熟，吃掉。跳舞，大笑。”
 
@@ -86,4 +98,4 @@ draft: false
 
 **你家有什么规矩？** 欢迎[在 X 上告诉我](https://x.com/jackleeforce)。
 
-*图片均从 Reddit 嵌入，版权归发帖人所有，点开后才会加载。*
+*直接显示的图片来自维基共享资源，按图下所列许可使用，并非文中 Reddit 网友所拍。其余图片从 Reddit 嵌入，版权归原作者所有，点开后才会加载。*

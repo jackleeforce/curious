@@ -1,6 +1,6 @@
 ---
 title: "Un crâne de cheval, une bûche et 39 °C : Noël à travers le monde"
-description: "Ce que des internautes de Reddit font vraiment à Noël, du pays de Galles au Kazakhstan, avec leurs photos."
+description: "Ce que des internautes de Reddit font vraiment à Noël, du pays de Galles au Kazakhstan, avec les liens vers leurs récits."
 date: 2026-12-28
 tags: [christmas, culture, reddit]
 draft: false
@@ -10,21 +10,27 @@ Au pays de Galles, un crâne de cheval monté sur un bâton peut venir frapper �
 
 Tout cela vient de Reddit, où l’on s’est posé la même question pendant tout le mois de décembre : que faites-vous vraiment à Noël ? Cet article s’appuie sur plus d’une douzaine de ces discussions. Ce sont des récits personnels, pas des statistiques, et l’habitude d’une famille n’est pas celle d’un pays. C’est aussi ce qui les rend plus amusants qu’une encyclopédie.
 
-<details class="reddit"><summary>Afficher la photo de Reddit : des rennes sous une aurore boréale, la veille de Noël</summary><iframe src="https://embed.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/?embed=true&amp;showmedia=true" title="Publication Reddit : des rennes sous une aurore boréale, la veille de Noël" height="620" loading="lazy"></iframe></details>
+La veille de Noël, quelqu’un a photographié [ses propres rennes sous une aurore boréale](https://www.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/). Là d’où cette personne vient, dit-elle, presque tout le monde en a.
 
-La personne qui a pris cette photo [est propriétaire des rennes](https://www.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/). Là d’où elle vient, dit-elle, presque tout le monde en a.
+<details class="reddit"><summary>Afficher la photo de Reddit : des rennes sous une aurore boréale, la veille de Noël</summary><iframe src="https://embed.reddit.com/r/NatureIsFuckingLit/comments/1yswnll/?embed=true&amp;showmedia=true" title="Publication Reddit : des rennes sous une aurore boréale, la veille de Noël" height="620" loading="lazy"></iframe></details>
 
 ## Des visiteurs inattendus
 
 **Pays de Galles.** La Mari Lwyd est un crâne de cheval sur un bâton, drapé de blanc et orné de rubans. Elle va de maison en maison entre Noël et le Nouvel An, et [il faut la vaincre dans une joute chantée](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tzanmqro8le/), sinon elle pille la cuisine. L’internaute avoue que le pillage est une blague : la laisser entrer porte bonheur.
 
-<details class="reddit"><summary>Afficher la photo de Reddit : la Mari Lwyd</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tzanmqro8le/?embed=true&amp;showmedia=true" title="Publication Reddit : la Mari Lwyd" height="760" loading="lazy"></iframe></details>
+![Une Mari Lwyd avec ses rubans et son drap blanc](./mari-lwyd.jpg)
+
+*Une Mari Lwyd avec ses rubans et son drap blanc. Photo : R. fiend, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mari_Lwyd_%28wiki%29.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), redimensionnée.*
 
 **Terre-Neuve, Canada.** Les « mummers » [se couvrent la tête et font du porte-à-porte](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyvr59i4138/) pour manger et boire. L’hôte doit deviner qui se cache sous le drap.
 
 <details class="reddit"><summary>Afficher la photo de Reddit : des mummers à Terre-Neuve</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyvr59i4138/?embed=true&amp;showmedia=true" title="Publication Reddit : des mummers à Terre-Neuve" height="660" loading="lazy"></iframe></details>
 
 **Catalogne.** Le Tió de Nadal est une bûche avec un visage peint, un bonnet rouge et une couverture. Les enfants [la nourrissent tout le mois de décembre](https://www.reddit.com/r/AskTheWorld/comments/1yoy8tu/comment/19uhrv3csm9xd/), surtout de mandarines, puis la frappent en chantant jusqu’à ce que les cadeaux sortent. L’explication se termine par : « Rien que de très normal ! »
+
+![Un Tió de Nadal à El Pinell de Brai, en Catalogne](./tio-de-nadal.jpg)
+
+*Un Tió de Nadal à El Pinell de Brai, en Catalogne. Photo : Juan Emilio Prades Bel, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:El_Ti%C3%B3_de_Nadal_2024,_El_Pinell_de_Brai.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), redimensionnée.*
 
 ## Des rituels aux règles strictes
 
@@ -46,6 +52,10 @@ La personne qui a pris cette photo [est propriétaire des rennes](https://www.re
 
 **Australie.** Au déjeuner, [crevettes, huîtres et barbecue](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8cl6j6ixxf/), parfois par plus de 35 °C. En dessert, la pavlova. Dans une discussion intitulée [« Show us ya Pav! »](https://www.reddit.com/r/australia/comments/1ysh6sf/), une pavlova impeccable a perdu cinq points faute de fruit de la passion. Dans le Queensland, quelqu’un attribue à la chaleur [onze ans de pavlovas ratées](https://www.reddit.com/r/australia/comments/1ysh6sf/comment/19ull2r802q1s/).
 
+![Une pavlova de Noël aux graines de grenade](./pavlova.jpg)
+
+*Une pavlova de Noël aux graines de grenade. Photo : Blueberry pancake, Shades0404, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_pavlova.jpg), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/), redimensionnée.*
+
 **La Nouvelle-Zélande et l’Australie** partagent aussi le cricket de jardin : [les enfants contre les oncles et tantes éméchés](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8dl002alol/), avec des règles qui changent dès que les enfants gagnent.
 
 **Brésil.** À Florianópolis, il faisait près de 39 °C quand [les extincteurs automatiques d’un centre commercial](https://www.reddit.com/r/brasil/comments/1ys698a/) ont arrosé le décor de Noël. Un internaute pose une bonne question : par cette chaleur, [pourquoi s’obstiner à décorer comme en hiver](https://www.reddit.com/r/brasil/comments/1ys698a/comment/19ulyxkatbebk/) ?
@@ -54,7 +64,9 @@ La personne qui a pris cette photo [est propriétaire des rennes](https://www.re
 
 **Philippines.** La Noche Buena est le repas de minuit du 24 décembre. Une famille a publié [les photos de sa version à petit budget, année après année](https://www.reddit.com/r/Philippines/comments/1ysa1ca/). C’est ma publication préférée : pas de grande table, pas de mise en scène, juste ce qu’ils ont cuisiné.
 
-<details class="reddit"><summary>Afficher la photo de Reddit : une Noche Buena économique, année après année</summary><iframe src="https://embed.reddit.com/r/Philippines/comments/1ysa1ca/?embed=true&amp;showmedia=true" title="Publication Reddit : une Noche Buena économique, année après année" height="640" loading="lazy"></iframe></details>
+![La table de Noche Buena d’une autre famille, décembre 2025](./noche-buena.jpg)
+
+*La table de Noche Buena d’une autre famille, décembre 2025. Photo : Ralff Nestor Nacor, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_Noche_Buena_in_the_Philippines,_Dec_2025.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), redimensionnée.*
 
 **En Afrique,** les réponses [d’une petite discussion](https://www.reddit.com/r/AskAnAfrican/comments/1ysub0p/) sont brèves et claires. Kenya : l’église, une sortie, ou le retour chez les grands-parents. Afrique du Sud et Eswatini : la famille, autour d’un braai, le barbecue local. Éthiopie : le Noël orthodoxe tombe le 7 janvier, quand plus de 40 jours de jeûne s’achèvent avec de la viande, des œufs et du lait. Et le Nigeria, en entier : « Tuer une bête. La cuisiner et la manger. Danser, rire. »
 
@@ -86,4 +98,4 @@ Et ce n’est pas tout à fait fini. La Mari Lwyd se promène jusqu’au Nouvel 
 
 **Et chez vous, quelle est la règle ?** Dites-le-moi [sur X](https://x.com/jackleeforce).
 
-*Les photos sont intégrées depuis Reddit et appartiennent à leurs auteurs. Elles ne se chargent que si vous les ouvrez.*
+*Les photos affichées directement viennent de Wikimedia Commons, sous les licences indiquées, et n’ont pas été prises par les internautes cités. Les autres sont intégrées depuis Reddit, appartiennent à leurs auteurs et ne se chargent que si vous les ouvrez.*
