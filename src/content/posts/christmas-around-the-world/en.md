@@ -46,11 +46,19 @@ On Christmas Eve, one person photographed [their own reindeer under the northern
 
 **Britain** and many of its former colonies have crackers. Two people pull, there’s a small bang, and out fall [a paper hat, a terrible joke and a tiny toy](https://www.reddit.com/r/AskTheWorld/comments/1yjy1yd/comment/19u2gz360gdj7/). They turn up in Norway too, where one family [makes Dad wear the pink crown](https://www.reddit.com/r/AskTheWorld/comments/1yjy1yd/comment/19u3290fptapw/) while he reads the joke.
 
+**Northern Ireland.** A big family gathering, turkey and plenty to drink, says [one commenter](https://www.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19unveageyyat/), and Santa brings everyone presents, the family pets included. Their dog, Spot, got a new bed and a big box of treats.
+
+<details class="reddit"><summary>Show photo from Reddit: Spot’s Christmas presents</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19unveageyyat/?embed=true&amp;showmedia=true" title="Reddit post: a dog’s Christmas presents in Northern Ireland" height="680" loading="lazy"></iframe></details>
+
 **Czechia.** The traditional main course is carp, and some families still [keep it alive in the bathtub](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyw8722wd51/) for a few days first. Others say the custom is fading.
 
 **Finland.** At noon on Christmas Eve, an official in Turku [reads out the Declaration of Christmas Peace](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19u1rxcrnh7r4/) from a balcony, a custom that goes back to the Middle Ages.
 
 **Greece.** Before Christmas trees took over, people [decorated boats](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8enlrz0ym8/). Some still do. Presents come from Saint Basil, on January 1.
+
+**Serbia.** “Everyone lights a tree on Christmas Eve,” [one commenter wrote](https://www.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19umcrz0pk8bo/). “Well, so do we.” Their photo shows a tree, dry leaves and all, burning on a bonfire in front of a crowd. This is the badnjak, a young oak burned on Christmas Eve, which for the Serbian Orthodox Church falls on January 6.
+
+<details class="reddit"><summary>Show photo from Reddit: a Christmas Eve bonfire in Serbia</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19umcrz0pk8bo/?embed=true&amp;showmedia=true" title="Reddit post: a Christmas Eve bonfire in Serbia" height="440" loading="lazy"></iframe></details>
 
 ## Christmas in a heatwave
 
@@ -104,7 +112,7 @@ The dates don’t match, and neither do the food, the weather or the person brin
 
 That may be what a tradition is: something that only looks strange from outside.
 
-It isn’t quite over, either. The Mari Lwyd is still out until New Year, Mexico cuts its cake on January 6, and Ethiopia celebrates on January 7.
+It isn’t quite over, either. The Mari Lwyd is still out until New Year, Mexico cuts its cake and Serbia burns its badnjak on January 6, and Ethiopia celebrates on January 7.
 
 **What’s the rule in your house?** Tell me [on X](https://x.com/jackleeforce).
 

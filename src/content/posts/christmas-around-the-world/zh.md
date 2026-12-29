@@ -46,11 +46,19 @@ draft: false
 
 **英国**和不少前殖民地有圣诞拉炮。两个人各拉一头，“啪”的一声，掉出[一顶纸帽子、一个很冷的笑话和一件小玩具](https://www.reddit.com/r/AskTheWorld/comments/1yjy1yd/comment/19u2gz360gdj7/)。挪威也有，有一家人会[逼爸爸戴上粉色纸王冠](https://www.reddit.com/r/AskTheWorld/comments/1yjy1yd/comment/19u3290fptapw/)念笑话。
 
+**北爱尔兰。** [一位网友说](https://www.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19unveageyyat/)，家里会有一场大聚会，吃火鸡，喝不少酒；圣诞老人给每个人都送礼物，连宠物也有份。他们家的狗 Spot 今年收到一张新床和一大盒零食。
+
+<details class="reddit"><summary>显示 Reddit 图片：Spot 和它的圣诞礼物</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19unveageyyat/?embed=true&amp;showmedia=true" title="Reddit 帖子：北爱尔兰一只狗的圣诞礼物" height="680" loading="lazy"></iframe></details>
+
 **捷克。** 传统主菜是鲤鱼，有些人家至今会先把活鱼[在浴缸里养几天](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyw8722wd51/)。不过也有人说，现在这么做的越来越少了。
 
 **芬兰。** 平安夜正午，图尔库的一位官员会在阳台上[宣读《圣诞和平宣言》](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19u1rxcrnh7r4/)，这个习俗可以追溯到中世纪。
 
 **希腊。** 圣诞树流行之前，人们[装饰的是船](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8enlrz0ym8/)，现在也还能见到。送礼物的是圣巴西略，日子是 1 月 1 日。
+
+**塞尔维亚。** [一位网友写道](https://www.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19umcrz0pk8bo/)：“大家平安夜都会点亮一棵树。嗯，我们也是。”配的照片里，一棵连枯叶都还挂着的树正在篝火上烧，周围站满了人。这叫 badnjak，是平安夜烧的一棵小橡树。塞尔维亚东正教会的平安夜在 1 月 6 日。
+
+<details class="reddit"><summary>显示 Reddit 图片：塞尔维亚的平安夜篝火</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19umcrz0pk8bo/?embed=true&amp;showmedia=true" title="Reddit 帖子：塞尔维亚的平安夜篝火" height="440" loading="lazy"></iframe></details>
 
 ## 热浪里的圣诞
 
@@ -104,7 +112,7 @@ draft: false
 
 也许传统就是这样，只有从外面看才显得奇怪。
 
-而且这个节还没完全过完：Mari Lwyd 会一直走到新年，墨西哥 1 月 6 日才切蛋糕，埃塞俄比亚 1 月 7 日才过圣诞。
+而且这个节还没完全过完：Mari Lwyd 会一直走到新年，墨西哥 1 月 6 日才切蛋糕，塞尔维亚同一天烧 badnjak，埃塞俄比亚 1 月 7 日才过圣诞。
 
 **你家有什么规矩？** 欢迎[在 X 上告诉我](https://x.com/jackleeforce)。
 

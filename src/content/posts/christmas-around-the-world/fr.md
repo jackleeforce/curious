@@ -46,11 +46,19 @@ La veille de Noël, quelqu’un a photographié [ses propres rennes sous une aur
 
 **Le Royaume-Uni** et nombre de ses anciennes colonies ont les crackers. On tire à deux, ça claque, et il en sort [un chapeau en papier, une très mauvaise blague et un petit jouet](https://www.reddit.com/r/AskTheWorld/comments/1yjy1yd/comment/19u2gz360gdj7/). On en trouve aussi en Norvège, où une famille [oblige le père à porter la couronne rose](https://www.reddit.com/r/AskTheWorld/comments/1yjy1yd/comment/19u3290fptapw/) pendant qu’il lit la blague.
 
+**Irlande du Nord.** Grande réunion de famille, dinde et de quoi boire, raconte [un internaute](https://www.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19unveageyyat/), et le père Noël apporte des cadeaux à tout le monde, animaux compris. Leur chien, Spot, a reçu un nouveau panier et une grosse boîte de friandises.
+
+<details class="reddit"><summary>Afficher la photo de Reddit : Spot et ses cadeaux de Noël</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19unveageyyat/?embed=true&amp;showmedia=true" title="Publication Reddit : les cadeaux de Noël d’un chien en Irlande du Nord" height="680" loading="lazy"></iframe></details>
+
 **Tchéquie.** Le plat traditionnel est la carpe, et certaines familles [la gardent encore vivante dans la baignoire](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19tyw8722wd51/) pendant quelques jours. D’autres disent que la coutume se perd.
 
 **Finlande.** Le 24 à midi, à Turku, un représentant de la ville [lit la Déclaration de paix de Noël](https://www.reddit.com/r/AskTheWorld/comments/1yibi6c/comment/19u1rxcrnh7r4/) depuis un balcon, une coutume qui remonte au Moyen Âge.
 
 **Grèce.** Avant l’arrivée du sapin, on [décorait des bateaux](https://www.reddit.com/r/AskACountry/comments/1ymmu5u/comment/19u8enlrz0ym8/). Certains le font encore. C’est saint Basile qui apporte les cadeaux, le 1er janvier.
+
+**Serbie.** « Tout le monde allume un sapin la veille de Noël », [écrit un internaute](https://www.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19umcrz0pk8bo/). « Eh bien, nous aussi. » Sa photo montre un arbre, feuilles sèches comprises, qui brûle sur un bûcher devant la foule. C’est le badnjak, un jeune chêne brûlé la veille de Noël, qui tombe le 6 janvier pour l’Église orthodoxe serbe.
+
+<details class="reddit"><summary>Afficher la photo de Reddit : un feu de la veille de Noël en Serbie</summary><iframe src="https://embed.reddit.com/r/AskTheWorld/comments/1ystfbs/comment/19umcrz0pk8bo/?embed=true&amp;showmedia=true" title="Publication Reddit : un feu de la veille de Noël en Serbie" height="440" loading="lazy"></iframe></details>
 
 ## Noël en pleine canicule
 
@@ -104,7 +112,7 @@ Les dates diffèrent, tout comme les plats, la météo et la personne qui apport
 
 C’est peut-être cela, une tradition : quelque chose qui ne paraît étrange que vu de l’extérieur.
 
-Et ce n’est pas tout à fait fini. La Mari Lwyd se promène jusqu’au Nouvel An, le Mexique coupe son gâteau le 6 janvier et l’Éthiopie fête Noël le 7.
+Et ce n’est pas tout à fait fini. La Mari Lwyd se promène jusqu’au Nouvel An, le Mexique coupe son gâteau et la Serbie brûle son badnjak le 6 janvier et l’Éthiopie fête Noël le 7.
 
 **Et chez vous, quelle est la règle ?** Dites-le-moi [sur X](https://x.com/jackleeforce).
 
